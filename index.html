@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logbook Filed — SIWES Logbook Filling &amp; Submission | Nsukka &amp; Enugu</title>
+<meta name="description" content="Professional SIWES logbook filling and submission for Computer Science students in Nsukka and Enugu. Only 20 slots. Fast, careful, done right — so you can focus on your IT.">
+<meta name="theme-color" content="#14213D">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Logbook Filed — SIWES Logbook Filling &amp; Submission">
+<meta property="og:description" content="Professionally completed SIWES logbooks and submission assistance for students in Nsukka and Enugu. Only 20 slots available.">
+<meta property="og:image" content="images/favicon.svg">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__stamp">
+    <svg viewBox="0 0 100 100" class="preloader__ring">
+      <circle cx="50" cy="50" r="42" />
+    </svg>
+    <span class="preloader__label">FILING&hellip;</span>
+  </div>
+</div>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- Nav -->
+<header class="nav" id="siteNav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__brand">
+      <span class="nav__brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17"/><path d="M12 21 L17.5 27 L28 14" fill="none"/></svg>
+      </span>
+      <span class="nav__brand-text">Logbook&nbsp;Filed</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#home" class="nav__link">Home</a>
+      <a href="#services" class="nav__link">Services</a>
+      <a href="#pricing" class="nav__link">Pricing</a>
+      <a href="#how" class="nav__link">How It Works</a>
+      <a href="#slots" class="nav__link">Available Slots</a>
+      <a href="#faq" class="nav__link">FAQ</a>
+      <a href="#contact" class="nav__link">Contact</a>
+    </nav>
+
+    <a href="#payment" class="btn btn--sage btn--small nav__cta">Reserve Your Slot</a>
+
+    <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <nav class="mobile-menu__links" aria-label="Mobile primary">
+    <a href="#home" class="mobile-menu__link"><span>01</span>Home</a>
+    <a href="#services" class="mobile-menu__link"><span>02</span>Services</a>
+    <a href="#pricing" class="mobile-menu__link"><span>03</span>Pricing</a>
+    <a href="#how" class="mobile-menu__link"><span>04</span>How It Works</a>
+    <a href="#slots" class="mobile-menu__link"><span>05</span>Available Slots</a>
+    <a href="#faq" class="mobile-menu__link"><span>06</span>FAQ</a>
+    <a href="#contact" class="mobile-menu__link"><span>07</span>Contact</a>
+  </nav>
+  <a href="#payment" class="btn btn--sage mobile-menu__cta">Reserve Your Slot</a>
+</div>
+
+<main id="home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__lines" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <div class="hero__copy reveal">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>20 slots only &middot; Nsukka </p>
+        <h1 class="hero__headline">Skip the stress of your SIWES logbook.</h1>
+        <p class="hero__sub">Professionally completed SIWES logbooks and submission assistance for Computer Science students in <strong>Nsukka</strong> and <strong>Enugu</strong> — filled properly, on time, entry by entry.</p>
+
+        <div class="hero__ctas">
+          <a href="#payment" class="btn btn--sage btn--large">Reserve Your Slot</a>
+          <a href="https://wa.me/2348105549830?text=Hello%2C%20I%27d%20like%20to%20know%20more%20about%20the%20SIWES%20Logbook%20service." target="_blank" rel="noopener" class="btn btn--outline btn--large">
+            <svg viewBox="0 0 24 24" class="btn__icon" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-.3-.1-1.2-.4-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.3 0-.5-.1-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.3 0 1.4 1 2.7 1.1 2.9.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.9-1.3.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <div class="hero__proof">
+          <div class="hero__proof-item"><strong>2</strong><span>locations served</span></div>
+          <div class="hero__proof-item"><strong>₦20k</strong><span>flat rate</span></div>
+          <div class="hero__proof-item"><strong>20</strong><span>slots total</span></div>
+        </div>
+      </div>
+
+      <div class="hero__visual reveal" style="--delay:.15s">
+        <div class="logbook-mock" aria-hidden="true">
+          <div class="logbook-mock__spine"></div>
+          <div class="logbook-mock__page">
+            <p class="logbook-mock__title">Weekly Diary of Activities</p>
+            <div class="logbook-mock__row"><span class="logbook-mock__label">Week</span><span class="logbook-mock__fill" data-w="18%"></span></div>
+            <div class="logbook-mock__row"><span class="logbook-mock__label">Day</span><span class="logbook-mock__fill" data-w="62%"></span></div>
+            <div class="logbook-mock__row"><span class="logbook-mock__label">Task</span><span class="logbook-mock__fill" data-w="88%"></span></div>
+            <div class="logbook-mock__row"><span class="logbook-mock__label">Task</span><span class="logbook-mock__fill" data-w="70%"></span></div>
+            <div class="logbook-mock__row"><span class="logbook-mock__label">Task</span><span class="logbook-mock__fill" data-w="45%"></span></div>
+            <div class="logbook-mock__stamp">FILED</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#services" class="hero__scroll-cue" aria-label="Scroll to services"><span></span></a>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section section--paper" id="services">
+    <div class="container">
+      <p class="section__eyebrow">What I handle</p>
+      <h2 class="section__title">Everything between you and a completed logbook.</h2>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><rect x="8" y="6" width="24" height="30" rx="2"/><path d="M14 14h12M14 20h12M14 26h8" /></svg>
+          </div>
+          <h3>SIWES Logbook Filling</h3>
+          <p>Daily and weekly entries written properly — clear, consistent, and true to your actual IT experience.</p>
+        </article>
+
+        <article class="service-card reveal" style="--delay:.08s">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14"/><path d="M13 20l5 5 9-10" fill="none"/></svg>
+          </div>
+          <h3>Logbook Submission</h3>
+          <p>Where applicable, I help get your completed logbook submitted correctly and on schedule.</p>
+        </article>
+
+        <article class="service-card reveal" style="--delay:.16s">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><path d="M20 6c-8 4-12 6-12 6v10c0 8 5 12 12 14 7-2 12-6 12-14V12s-4-2-12-6z"/></svg>
+          </div>
+          <h3>Stress-Free Process</h3>
+          <p>No more scrambling for entries the night before an inspection. It's handled, quietly and properly.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section--ink" id="how">
+    <div class="container">
+      <p class="section__eyebrow section__eyebrow--light">The process</p>
+      <h2 class="section__title section__title--light">Five steps, start to filed.</h2>
+
+      <ol class="steps">
+        <li class="steps__item reveal">
+          <span class="steps__num">01</span>
+          <div><h3>Reserve your slot</h3><p>Secure one of the 20 spots before they're gone.</p></div>
+        </li>
+        <li class="steps__item reveal" style="--delay:.06s">
+          <span class="steps__num">02</span>
+          <div><h3>Make payment</h3><p>Pay the flat rate of ₦20,000 via PalmPay.</p></div>
+        </li>
+        <li class="steps__item reveal" style="--delay:.12s">
+          <span class="steps__num">03</span>
+          <div><h3>Send your receipt</h3><p>Share proof of payment on WhatsApp for confirmation.</p></div>
+        </li>
+        <li class="steps__item reveal" style="--delay:.18s">
+          <span class="steps__num">04</span>
+          <div><h3>Share your details</h3><p>Give the information needed to fill your entries accurately.</p></div>
+        </li>
+        <li class="steps__item reveal" style="--delay:.24s">
+          <span class="steps__num">05</span>
+          <div><h3>Logbook completed</h3><p>Your entries are written up and submitted where applicable.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section section--paper" id="pricing">
+    <div class="container container--narrow">
+      <p class="section__eyebrow">Pricing</p>
+      <h2 class="section__title">One rate. No surprises.</h2>
+
+      <div class="price-card reveal">
+        <div class="price-card__stamp" aria-hidden="true">
+          <svg viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="44"/>
+            <path id="stampCirclePath" d="M 50,50 m -34,0 a 34,34 0 1,1 68,0 a 34,34 0 1,1 -68,0" fill="none"/>
+            <text><textPath href="#stampCirclePath">&#8226; TRUSTED &#8226; STUDENT-FRIENDLY &#8226; NSUKKA &#8226; ENUGU </textPath></text>
+          </svg>
+        </div>
+        <p class="price-card__label">Flat rate</p>
+        <p class="price-card__amount">&#8358;20,000</p>
+        <ul class="price-card__list">
+          <li>Professional logbook filling</li>
+          <li>Submission assistance</li>
+          <li>Quick processing</li>
+          <li>WhatsApp support throughout</li>
+        </ul>
+        <a href="#payment" class="btn btn--sage btn--large price-card__cta">Reserve Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVAILABILITY -->
+  <section class="section section--ink" id="slots">
+    <div class="container container--narrow">
+      <div class="availability reveal">
+        <div class="availability__stamp-wrap">
+          <div class="availability__stamp" id="availabilityStamp" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <circle cx="60" cy="60" r="52"/>
+              <circle cx="60" cy="60" r="42"/>
+              <text x="60" y="55" text-anchor="middle">OPEN</text>
+              <text x="60" y="72" text-anchor="middle">SLOTS</text>
+            </svg>
+          </div>
+        </div>
+        <p class="section__eyebrow section__eyebrow--light">Availability</p>
+        <h2 class="section__title section__title--light">Only 20 slots available.</h2>
+        <p class="availability__count">
+          <span id="slotsRemaining" data-total="20" data-remaining="12">12</span> / <span id="slotsTotal">20</span> slots remaining
+        </p>
+        <div class="availability__bar" role="progressbar" aria-valuemin="0" aria-valuemax="20" aria-valuenow="12" aria-label="Slots remaining">
+          <div class="availability__bar-fill" id="availabilityFill"></div>
+        </div>
+        <p class="availability__note">Once a batch is claimed, entries close for that round — reserve early.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATIONS
+  <section class="section section--paper" id="locations">
+    <div class="container">
+      <p class="section__eyebrow">Where I operate</p>
+      <h2 class="section__title">Two locations, served properly.</h2>
+      <p class="section__lede">This service currently runs only within these two areas — it keeps turnaround fast and quality consistent.</p>
+
+      <div class="locations-grid">
+        <div class="location-card reveal">
+          <span class="location-card__pin" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>
+          </span>
+          <h3>Nsukka</h3>
+          <span class="location-card__status">Available</span>
+        </div>
+        <div class="location-card reveal" style="--delay:.1s">
+          <span class="location-card__pin" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>
+          </span>
+          <h3>Enugu</h3>
+          <span class="location-card__status">Available</span>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- PAYMENT -->
+  <section class="section section--ink" id="payment">
+    <div class="container container--narrow">
+      <p class="section__eyebrow section__eyebrow--light">Reserve your slot</p>
+      <h2 class="section__title section__title--light">Send payment to secure your place.</h2>
+
+      <div class="payment-card reveal">
+        <div class="payment-card__row">
+          <span class="payment-card__label">Payment method</span>
+          <span class="payment-card__value">PalmPay</span>
+        </div>
+        <div class="payment-card__row payment-card__row--account">
+          <span class="payment-card__label">Account number</span>
+          <span class="payment-card__account">
+            <span id="accountNumber">9053477858</span>
+            <button class="copy-btn" id="copyAccountBtn" type="button" data-account="9053477858">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1.5"/><path d="M5 15V6a1.5 1.5 0 0 1 1.5-1.5H15" fill="none"/></svg>
+              <span>Copy</span>
+            </button>
+          </span>
+        </div>
+        <p class="payment-card__amount-note">Amount: <strong>&#8358;20,000</strong></p>
+        <p class="payment-card__note">After payment, kindly send your payment receipt on WhatsApp for confirmation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHATSAPP VERIFICATION -->
+  <section class="section section--paper" id="contact">
+    <div class="container container--narrow">
+      <p class="section__eyebrow">Last step</p>
+      <h2 class="section__title">Confirm your payment on WhatsApp.</h2>
+      <p class="section__lede">Tap below to open a chat pre-filled with your confirmation message — reply comes fast.</p>
+
+      <a class="whatsapp-cta reveal" href="https://wa.me/2348105549830?text=Hello%2C%20I%20have%20made%20payment%20for%20the%20SIWES%20Logbook%20service.%20Please%20verify%20my%20payment." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" class="whatsapp-cta__icon" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-.3-.1-1.2-.4-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.3 0-.5-.1-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.3 0 1.4 1 2.7 1.1 2.9.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.9-1.3.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+        <span>
+          <strong>Send payment receipt</strong>
+          <small>Opens WhatsApp &middot; 0810 554 9830</small>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--paper" id="faq">
+    <div class="container container--narrow">
+      <p class="section__eyebrow">Questions</p>
+      <h2 class="section__title">Before you reserve.</h2>
+
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-item__q" aria-expanded="false">Who can apply?<span class="faq-item__icon"></span></button>
+          <div class="faq-item__a"><p>Any Computer Science student currently on SIWES/Industrial Training who needs their logbook filled and, where applicable, submitted.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-item__q" aria-expanded="false">Can students outside Nsukka or Enugu apply?<span class="faq-item__icon"></span></button>
+          <div class="faq-item__a"><p>Not at the moment — the service currently runs only within Nsukka and Enugu to keep turnaround fast and quality consistent.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-item__q" aria-expanded="false">How many slots are available?<span class="faq-item__icon"></span></button>
+          <div class="faq-item__a"><p>Only 20 slots per batch. Once they're filled, entries close until the next round opens.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-item__q" aria-expanded="false">How long does it take?<span class="faq-item__icon"></span></button>
+          <div class="faq-item__a"><p>Turnaround is fast once your details are received — most logbooks are completed within a few days, depending on volume.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-item__q" aria-expanded="false">Is payment refundable?<span class="faq-item__icon"></span></button>
+          <div class="faq-item__a"><p>Payments secure your slot and hold your place in the batch, so they are non-refundable once confirmed. Reach out on WhatsApp with any concerns before paying.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <span class="nav__brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17"/><path d="M12 21 L17.5 27 L28 14" fill="none"/></svg>
+      </span>
+      <p>Logbook Filed</p>
+      <p class="footer__tag">SIWES logbook filling &amp; submission for Nsukka &amp; Enugu.</p>
+    </div>
+
+    <div class="footer__col">
+      <h4>Quick Links</h4>
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#how">How It Works</a>
+      <a href="#slots">Available Slots</a>
+      <a href="#faq">FAQ</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>WhatsApp Contact</h4>
+      <a href="https://wa.me/2348105549830" target="_blank" rel="noopener">0810 554 9830</a>
+      <p class="footer__muted">Fastest way to reach me directly.</p>
+    </div>
+
+    <div class="footer__col">
+      <h4>PalmPay Payment</h4>
+      <p>PalmPay &middot; 9053477858</p>
+      <p class="footer__muted">Send receipt on WhatsApp after payment.</p>
+    </div>
+  </div>
+  <div class="footer__bottom container">
+    <p>&copy; <span id="year"></span> Logbook Filed. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="fab-whatsapp" href="https://wa.me/2348105549830?text=Hello%2C%20I%27d%20like%20to%20know%20more%20about%20the%20SIWES%20Logbook%20service." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-.3-.1-1.2-.4-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.3 0-.5-.1-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.3 0 1.4 1 2.7 1.1 2.9.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.9-1.3.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+</a>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
